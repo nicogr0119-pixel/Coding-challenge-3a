@@ -31,3 +31,10 @@ if (liam) liam.email = "liam.c.2025@example.com";
 // Add a new purchase 
 let noah = customers.find(c => c.name === "Noah Patel");
 if (noah) noah.purchases.push("Referral Bonus");
+//Displaying customer info 
+console.log("=== Customer Records ===");
+customers.forEach((c, i) => {
+  console.log(
+    `${i + 1}. ${c.name} — ${c.email} | Total Purchases: ${c.purchases.length}`
+  );
+});
