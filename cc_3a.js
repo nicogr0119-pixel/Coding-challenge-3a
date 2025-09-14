@@ -24,3 +24,10 @@ customers.push({
 });
 //remove first custo 
 let removed = customers.shift();
+//update email 
+let liam = customers.find(c => c.name === "Liam Chen");
+if (liam) liam.email = "liam.c.2025@example.com";
+
+// Add a new purchase 
+let noah = customers.find(c => c.name === "Noah Patel");
+if (noah) noah.purchases.push("Referral Bonus");
