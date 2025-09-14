@@ -16,3 +16,11 @@ let customers = [
     purchases: ["Annual Plan", "Addon: Priority Support"]
   }
 ];
+// adding new custo with push 
+customers.push({
+  name: "Sophia Johnson",
+  email: "sophia.johnson@example.com",
+  purchases: ["Trial", "Upgrade: Pro"]
+});
+//remove first custo 
+let removed = customers.shift();
